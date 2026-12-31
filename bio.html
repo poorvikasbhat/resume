@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bio-data | Poorvika S Bhat</title>
+  <meta name="description" content="Personal details of Poorvika S Bhat.">
+  <!-- Runs before the page is drawn, so dark mode does not flash white -->
+  <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";</script>
+  <link rel="icon" href="images/icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="rail">
+    <a class="brand" href="index.html">Poorvika S Bhat <span>4PM24CS095</span></a>
+    <button class="icon-button menu-button" type="button" aria-label="Menu" aria-controls="nav-links" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="bio.html" aria-current="page">Bio-data</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="icon-button theme-button" type="button" aria-label="Switch between dark and light mode">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div>
+        <h1>Bio-data</h1>
+        <p>A short introduction and my details.</p>
+      </div>
+      <button class="button outline print-button" type="button">Print this page</button>
+    </div>
+
+    <section class="row" aria-labelledby="about">
+      <h2 id="about">About me</h2>
+      <p>I’m a third-year Computer Science and Engineering student. I build for the web with HTML, CSS, JavaScript and React, and I keep my code on GitHub.</p>
+    </section>
+
+    <section class="row" aria-labelledby="details">
+      <h2 id="details">Details</h2>
+      <table>
+        <tbody>
+          <tr><th scope="row">Full name</th><td>Poorvika S Bhat</td></tr>
+          <tr><th scope="row">USN</th><td>4PM24CS095</td></tr>
+          <tr><th scope="row">College</th><td>PES Institute of Technology and Management, Shivamogga</td></tr>
+          <tr><th scope="row">Branch</th><td>Computer Science and Engineering</td></tr>
+          <tr><th scope="row">Year</th><td>Third year</td></tr>
+          <tr><th scope="row">GitHub</th><td><a href="https://github.com/poorvikasbhat" target="_blank" rel="noopener">github.com/poorvikasbhat</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Poorvika S Bhat. Made for BCS504L Web Technology Lab.</p>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg>
+  </a>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
